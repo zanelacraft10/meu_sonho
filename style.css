@@ -1,0 +1,247 @@
+/* página */
+body {
+    background-color: #0d3263;
+    font-family: Arial, sans-serif;
+}
+.menu-topo {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+}
+
+div[class*=box] {
+    height: 100%;
+    width: 33.33%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-1 { background-color: #072d5f; }
+.box-2 { background-color: #072d5f; }
+.box-3 { background-color: #072d5f; }
+
+.btn {
+    line-height: 50px;
+    height: 50px;
+    text-align: center;
+    width: 200px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+/* 
+========================
+      BUTTON ONE
+========================
+*/
+.btn-one {
+    color: #000000;
+    transition: all 0.3s;
+    position: relative;
+}
+.btn-one span {
+    transition: all 0.3s;
+    z-index: 2;
+    position: relative;
+}
+.btn-one::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    transition: all 0.3s;
+    border-top: 1px solid rgba(255,255,255,0.5);
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+    transform: scale(0.1, 1);
+}
+.btn-one:hover span {
+    letter-spacing: 2px;
+}
+.btn-one:hover::before {
+    opacity: 1; 
+    transform: scale(1, 1); 
+}
+.btn-one::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    transition: all 0.3s;
+    background-color: rgba(255, 255, 255, 0.056);
+}
+.btn-one:hover::after {
+    opacity: 0; 
+    transform: scale(0.1, 1);
+}
+
+/* 
+========================
+      BUTTON TWO
+========================
+*/
+.btn-two {
+    color: #D4C14A;
+    transition: all 0.5s;
+    position: relative; 
+}
+.btn-two span {
+    z-index: 2; 
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%; 
+    line-height: 50px;
+}
+.btn-two::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    transition: all 0.5s;
+    border: 1px solid rgba(255,255,255,0.2);
+    background-color: rgba(255,255,255,0.1);
+}
+.btn-two::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    transition: all 0.5s;
+    border: 1px solid rgba(255,255,255,0.2);
+    background-color: rgba(255,255,255,0.1);
+}
+.btn-two:hover::before {
+    transform: rotate(-45deg);
+    background-color: rgba(255,255,255,0);
+}
+.btn-two:hover::after {
+    transform: rotate(45deg);
+    background-color: rgba(255,255,255,0);
+}
+
+/* 
+========================
+      BUTTON THREE
+========================
+*/
+.btn-three {
+    color: #D4C14A;
+    transition: all 0.5s;
+    position: relative;
+}
+.btn-three span {
+    z-index: 2;
+    position: relative;
+}
+.btn-three::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background-color: rgba(255,255,255,0.1);
+    transition: all 0.3s;
+}
+.btn-three:hover::before {
+    opacity: 0;
+    transform: scale(0.5, 0.5);
+}
+.btn-three::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    transition: all 0.3s;
+    border: 1px solid rgba(255,255,255,0.5);
+    transform: scale(1.2, 1.2);
+}
+.btn-three:hover::after {
+    opacity: 1;
+    transform: scale(1, 1);
+}
+
+/* título */
+h2 {
+    color: #333333;
+}
+
+/* formulário */
+form {
+    background-color: white;
+    width: 450px;
+    margin: auto;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+}
+
+
+/* campos */
+input {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+}
+
+/* textarea */
+textarea {
+    width: 50%;
+    height: 120px;
+    margin-top: 10px;
+    padding: 8px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    resize: none;
+}
+
+/* botão enviar */
+input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+/* botão limpar */
+input[type="reset"] {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* efeito nos campos */
+input:focus,
+textarea:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
